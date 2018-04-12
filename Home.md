@@ -1,4 +1,3 @@
-![ExNotes UG Front](SG_pics/SG_front.png)
 # PwC Technical Documentation Style Guide # 
 *PwC Confidential*
 
