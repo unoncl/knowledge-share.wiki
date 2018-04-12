@@ -1,4 +1,4 @@
-# PwC Technical Documentation Style Guide # 
+# GTS Technical Documentation Style Guide # 
 *PwC Confidential*
 
 *Version 1.0.0*
